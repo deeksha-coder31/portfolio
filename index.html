@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Deekshitha M V | Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <!-- jQuery (for smooth scroll and tiny helpers) -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body class="light">
+  <!-- ====== NAVBAR ====== -->
+  <header id="navbar" class="glass">
+    <nav class="container">
+      <a class="brand" href="#home">Deekshitha <span>MV</span></a>
+      <button id="navToggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <ul id="navMenu">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#summary">Summary</a></li>
+        <li><a href="#about">Biodata</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#certs">Certifications</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#hobbies">Hobbies</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li class="theme-li">
+          <button id="themeToggle" aria-label="Toggle theme">🌙</button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ====== HERO (Parallax) ====== -->
+  <section id="home" class="hero parallax">
+    <div class="overlay"></div>
+    <div class="hero-content container">
+      <h1 class="reveal">Hi, I’m <span>Deekshitha M V</span></h1>
+      <p class="subtitle reveal">Web Developer • Data Analyst • Innovator</p>
+      <div class="cta reveal">
+        <a class="btn primary" href="#projects">View Projects</a>
+        <a class="btn ghost" href="#contact">Hire Me</a>
+      </div>
+      <div class="hero-stats reveal">
+        <div><h3>10+</h3><p>Projects</p></div>
+        <div><h3>3</h3><p>Internships</p></div>
+        <div><h3>9.4</h3><p>CGPA</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== PROFESSIONAL SUMMARY ====== -->
+  <section id="summary" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Professional Summary</h2>
+      <p class="lead reveal">
+        CSE student passionate about <strong>Web Development</strong>, <strong>Data Analytics</strong>, and <strong>Cloud</strong>.
+        Skilled in C, Python, Java, HTML, CSS, Node.js, MySQL, MongoDB, and DSA. I build responsive, accessible, and scalable
+        web solutions with clean UI and solid engineering practices (Git/GitHub, deployments, code reviews).
+      </p>
+      <div class="summary-cards">
+        <div class="card reveal">
+          <h3>What I Do</h3>
+          <ul>
+            <li>Responsive Frontends (HTML/CSS/JS)</li>
+            <li>APIs & Data Handling</li>
+            <li>Cloud-ready Deployments</li>
+          </ul>
+        </div>
+        <div class="card reveal">
+          <h3>Strengths</h3>
+          <ul>
+            <li>Problem Solving & DSA</li>
+            <li>UI/UX Attention to Detail</li>
+            <li>Team Collaboration (GitHub)</li>
+          </ul>
+        </div>
+        <div class="card reveal">
+          <h3>Goals</h3>
+          <ul>
+            <li>Ship production-quality apps</li>
+            <li>Contribute to OSS</li>
+            <li>Keep learning modern stacks</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== BIODATA / ABOUT ====== -->
+  <section id="about" class="section alt">
+    <div class="container">
+      <h2 class="section-title reveal">Biodata</h2>
+      <div class="about-grid">
+        <div class="about-text card reveal">
+          <p><strong>Name:</strong> Deekshitha M V</p>
+          <p><strong>Phone:</strong> 9880988655</p>
+          <p><strong>Email:</strong> <a href="mailto:deekshadeeksha590@gmail.com">deekshadeeksha590@gmail.com</a></p>
+          <p><strong>Location:</strong> Bengaluru, India</p>
+          <p><strong>Profiles:</strong>
+            <a href="https://github.com/deeksha-coder31" target="_blank" rel="noreferrer">GitHub</a> ·
+            <a href="https://www.linkedin.com/in/deekshitha-m-v-56aa335a" target="_blank" rel="noreferrer">LinkedIn</a>
+          </p>
+          <div class="actions">
+            <!-- Replace href with your actual resume file URL (PDF) -->
+            <a class="btn primary" href="resume.pdf" download>⬇️ Download Resume</a>
+          </div>
+        </div>
+        <div class="about-qr card reveal">
+          <h3>Open my resume via QR</h3>
+          <!-- Change the `data=` value to your live resume link after deployment -->
+          <img alt="Resume QR"
+               src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=https%3A%2F%2Fyour-live-resume-link-here"/>
+          <p class="hint">Scan to view/download my resume</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== EXPERIENCE (Timeline) ====== -->
+  <section id="experience" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Experience</h2>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="dot"></div>
+          <div class="content card">
+            <h3>Cognifyz Technologies — Web Development Intern</h3>
+            <p class="meta">Jun 2025 – Jul 2025</p>
+            <p>Built responsive pages (HTML/CSS/JS), collaborated with GitHub, and shipped cloud deployments.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="dot"></div>
+          <div class="content card">
+            <h3>Vault of Codes — Web Development Intern</h3>
+            <p class="meta">Aug 2025 – Sep 2025</p>
+            <p>Implemented REST APIs, enhanced cross-browser compatibility, optimized UI performance.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="dot"></div>
+          <div class="content card">
+            <h3>Nxtwave — Web Development Intern</h3>
+            <p class="meta">Sep 2025 – Oct 2025</p>
+            <p>Delivered a web cloning project focusing on UX consistency and API integration.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== PROJECTS (Cards + Modals) ====== -->
+  <section id="projects" class="section alt">
+    <div class="container">
+      <h2 class="section-title reveal">Projects</h2>
+      <div class="grid">
+        <article class="project card reveal">
+          <div class="thumb"></div>
+          <h3>E-Commerce Website</h3>
+          <p>Full-stack store with responsive UI (React/Node concept). Demo UI built in vanilla HTML/CSS/JS.</p>
+          <button class="btn ghost open-modal" data-modal="p1">View Details</button>
+        </article>
+        <article class="project card reveal">
+          <div class="thumb"></div>
+          <h3>AI Customer Support Chatbot</h3>
+          <p>Automates FAQs and ticket triage. Node.js + Dialogflow concept; UI prototype built here.</p>
+          <button class="btn ghost open-modal" data-modal="p2">View Details</button>
+        </article>
+        <article class="project card reveal">
+          <div class="thumb"></div>
+          <h3>Food Donation System</h3>
+          <p>React + MongoDB concept app to donate/manage food items. Accessibility-first UI prototype.</p>
+          <button class="btn ghost open-modal" data-modal="p3">View Details</button>
+        </article>
+        <article class="project card reveal">
+          <div class="thumb"></div>
+          <h3>Web Cloning Project</h3>
+          <p>Pixel-perfect UI clones to practice layouts, grids, and component design.</p>
+          <button class="btn ghost open-modal" data-modal="p4">View Details</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Modals -->
+  <div id="p1" class="modal">
+    <div class="modal-dialog">
+      <button class="modal-close" aria-label="Close">×</button>
+      <h3>E-Commerce Website</h3>
+      <p>Features: product grid, cart UI, mock checkout flow, responsive filters, and SEO-friendly markup.</p>
+    </div>
+  </div>
+  <div id="p2" class="modal">
+    <div class="modal-dialog">
+      <button class="modal-close" aria-label="Close">×</button>
+      <h3>AI Customer Support Chatbot</h3>
+      <p>Features: intent detection concept, handover to agent, analytics dashboard UI.</p>
+    </div>
+  </div>
+  <div id="p3" class="modal">
+    <div class="modal-dialog">
+      <button class="modal-close" aria-label="Close">×</button>
+      <h3>Food Donation System</h3>
+      <p>Features: donor listing UI, request tracking mock, map placeholder, and accessible forms.</p>
+    </div>
+  </div>
+  <div id="p4" class="modal">
+    <div class="modal-dialog">
+      <button class="modal-close" aria-label="Close">×</button>
+      <h3>Web Cloning Project</h3>
+      <p>Features: modern layouts, component library, and performance-oriented CSS patterns.</p>
+    </div>
+  </div>
+
+  <!-- ====== SKILLS (Animated Bars + Chips) ====== -->
+  <section id="skills" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Skills</h2>
+
+      <div class="skill-bars">
+        <div class="bar reveal">
+          <span>HTML/CSS</span>
+          <div class="track"><div class="fill" data-width="95"></div></div>
+        </div>
+        <div class="bar reveal">
+          <span>JavaScript</span>
+          <div class="track"><div class="fill" data-width="88"></div></div>
+        </div>
+        <div class="bar reveal">
+          <span>Python</span>
+          <div class="track"><div class="fill" data-width="85"></div></div>
+        </div>
+        <div class="bar reveal">
+          <span>Java</span>
+          <div class="track"><div class="fill" data-width="80"></div></div>
+        </div>
+        <div class="bar reveal">
+          <span>MySQL / MongoDB</span>
+          <div class="track"><div class="fill" data-width="82"></div></div>
+        </div>
+        <div class="bar reveal">
+          <span>DSA / Problem Solving</span>
+          <div class="track"><div class="fill" data-width="86"></div></div>
+        </div>
+      </div>
+
+      <div class="chips reveal">
+        <span>C</span><span>React (concept)</span><span>Node.js</span><span>REST APIs</span>
+        <span>Git/GitHub</span><span>Responsive Design</span><span>Accessibility</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== ACHIEVEMENTS ====== -->
+  <section id="achievements" class="section alt">
+    <div class="container">
+      <h2 class="section-title reveal">Achievements</h2>
+      <ul class="list reveal">
+        <li>Shortlisted at India Sustainability STARTATHON 2025 for climate-tech innovation.</li>
+        <li>Top performance in CCBP 4.0 Foundation (Nxtwave).</li>
+        <li>Led multiple college tech events and hackathon teams.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ====== CERTIFICATIONS ====== -->
+  <section id="certs" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Certifications</h2>
+      <ul class="list reveal">
+        <li>DevOps — Infosys</li>
+        <li>PHP & MySQL — IIT Bombay</li>
+        <li>C Programming — Infosys Springboard</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ====== EDUCATION (Mini timeline) ====== -->
+  <section id="education" class="section alt">
+    <div class="container">
+      <h2 class="section-title reveal">Education</h2>
+      <div class="timeline mini">
+        <div class="timeline-item reveal">
+          <div class="dot"></div>
+          <div class="content card">
+            <h3>B.E. CSE — Atria Institute of Technology</h3>
+            <p class="meta">2023 – 2027 | CGPA: 9.4</p>
+            <p>Coursework: DSA, DBMS, OOP, OS, CN, Web Tech, ML basics.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== HOBBIES ====== -->
+  <section id="hobbies" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Hobbies & Interests</h2>
+      <div class="chips reveal">
+        <span>Design</span><span>Writing</span><span>Public Speaking</span>
+        <span>Badminton</span><span>Problem Solving</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CONTACT ====== -->
+  <section id="contact" class="section alt">
+    <div class="container">
+      <h2 class="section-title reveal">Contact</h2>
+      <div class="contact-grid">
+        <div class="card reveal">
+          <p><strong>Phone:</strong> 9880988655</p>
+          <p><strong>Email:</strong> <a href="mailto:deekshadeeksha590@gmail.com">deekshadeeksha590@gmail.com</a></p>
+          <p><strong>GitHub:</strong> <a target="_blank" rel="noreferrer" href="https://github.com/deeksha-coder31">deeksha-coder31</a></p>
+          <p><strong>LinkedIn:</strong> <a target="_blank" rel="noreferrer" href="https://www.linkedin.com/in/deekshitha-m-v-56aa335a">Profile</a></p>
+        </div>
+        <form class="card reveal" onsubmit="event.preventDefault(); alert('Thanks! This demo form is HTML-only.');">
+          <div class="row">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+          </div>
+          <textarea rows="5" placeholder="Your Message"></textarea>
+          <button class="btn primary" type="submit">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer>
+    <p>© 2025 Deekshitha M V • Built with ❤️ HTML, CSS & JS • <a href="#home">Back to top ↑</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
